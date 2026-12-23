@@ -1,6 +1,6 @@
 # Kaiden Fitterer Death Sound for Unturned
 
-Two independent client modules by **Scam**. Install either one or both.  
+Two independent client modules by **MCpurple2**. Install either one or both.  
 两个独立的 Unturned 客户端音效模块，可以单独安装，也可以同时使用。
 
 **v1.0.0 · Pre-release / 预发布**  
